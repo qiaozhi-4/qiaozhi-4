@@ -1,0 +1,5 @@
+# 禁用无扩展名加密脚本产物的文本 diff，避免超长单行触发编辑器卡死
+* -diff
+.* diff
+*.* diff
+*.jpg binary
